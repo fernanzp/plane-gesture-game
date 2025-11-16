@@ -19,7 +19,7 @@ Este proyecto fue construido con **Python 3.11**.
 
 1.  Clona este repositorio:
     ```bash
-    git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
+    git clone [https://github.com/fernanzp/plane-gesture-game.git](https://github.com/fernanzp/plane-gesture-game.git)
     ```
 
 2.  Navega a la carpeta del proyecto e instala las dependencias:
